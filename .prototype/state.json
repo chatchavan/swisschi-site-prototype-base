@@ -1,0 +1,10 @@
+{
+  "h1": "Base",
+  "lines": [
+    "- Minimal theme",
+    "- Create a Github Issue template for people to submit news and event to be announced on the website.",
+    "- Make each research group its own markdown document that is transcluded into the Groups page. Each group can click on “Edit this page” link of their page to fork, edit, commit, and submit a pull request.",
+    "  - Make a tutorial for this process (as a Markdown file on Github). Link this Tutorial to the first paragraph of the Groups page"
+  ],
+  "comments": {}
+}
