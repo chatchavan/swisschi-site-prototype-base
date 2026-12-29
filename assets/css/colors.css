@@ -1,0 +1,12 @@
+/* Every color of the site. Change these values to re-theme it.
+   Keep text colors at a contrast of at least 4.5:1 on their background. */
+:root {
+  --paper: #ffffff;         /* page background */
+  --ink: #000000;           /* text and headings */
+  --ink-quiet: #53616a;     /* secondary text */
+  --rule: #cdd6d9;          /* lines between sections */
+  --accent: #00606e;        /* links, focus outline, current page */
+  --accent-strong: #00363e; /* links under the pointer */
+  --notice-paper: #e4eff1;  /* prototype banner background */
+  --notice-ink: #000000;    /* prototype banner text */
+}
